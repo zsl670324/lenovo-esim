@@ -168,7 +168,7 @@
     <string name="ui_connect_with_adb" formatted="false">"通过 ADB 连接"</string>
     <string name="ui_one_command_no_extra_script_shizuku_or_root" formatted="false">"一条命令，无需额外脚本、Shizuku 或 root。"</string>
     <string name="ui_1_connect_this_phone" formatted="false">"1. 连接这台手机"</string>
-    <string name="ui_enable_usb_debugging_and_authorize_your_trusted_computer_keep_8b" formatted="false">"开启 USB 调试，并授权你信任的电脑。请让 8bercue 保持在此页面。"</string>
+    <string name="ui_enable_usb_debugging_and_authorize_your_trusted_computer_keep_8b" formatted="false">"开启 USB 调试，并授权你信任的电脑。请让 联想eSIM 保持在此页面。"</string>
     <string name="ui_2_run_this_on_your_computer" formatted="false">"2. 在电脑上运行命令"</string>
     <string name="ui_copy_adb_command" formatted="false">"复制 ADB 命令"</string>
     <string name="ui_command_copied" formatted="false">"命令已复制"</string>
@@ -176,7 +176,7 @@
     <string name="ui_start_connection_again" formatted="false">"重新连接"</string>
     <string name="ui_the_command_stays_the_same_after_app_updates_with_several_phones" formatted="false">"应用更新后，命令保持不变。如果连接了多台手机，请将 adb shell 换成 adb -s SERIAL shell，指定这台手机。"</string>
     <string name="ui_3_wait_for_connection_confirmation" formatted="false">"3. 等待连接确认"</string>
-    <string name="ui_your_computer_must_say_8bercue_connected_or_already_connected_th" formatted="false">"电脑应显示“8bercue connected”或“already connected”。此页面随后自动关闭，并检查卡片访问权限。仅有后台进程不代表连接成功。"</string>
+    <string name="ui_your_computer_must_say_8bercue_connected_or_already_connected_th" formatted="false">"电脑应显示“联想eSIM connected”或“already connected”。此页面随后自动关闭，并检查卡片访问权限。仅有后台进程不代表连接成功。"</string>
     <string name="ui_no_profiles_are_changed_by_connecting_if_the_timer_expires_tap_s" formatted="false">"连接不会更改任何配置。授权过期后，请点按“重新连接”并再次运行同一命令。手机重启、应用更新或服务终止后需重新连接。"</string>
     <string name="ui_delete" formatted="false">"删除"</string>
     <string name="ui_connect_your_card_to_review_and_install_you_can_enter_or_scan_yo" formatted="false">"请连接卡片以核对并安装。你可以先输入或扫描激活码。"</string>
@@ -344,12 +344,12 @@
     <string name="ui_notification_status_is_unavailable_contact_the_operator_if_servi" formatted="false">"通知状态不可用。如果服务尚未就绪，请联系运营商；不要重新安装该配置。"</string>
     <string name="ui_notification_delivery_is_not_confirmed_do_not_reinstall_to_retry" formatted="false">"尚未确认通知送达。不要通过重新安装配置来重试。"</string>
     <string name="ui_computer_detected_starting_the_local_service" formatted="false">"已检测到电脑，正在启动本地服务…"</string>
-    <string name="ui_open_8bercue_connect_using_computer_or_start_connection_again_th" formatted="false">"请打开“8bercue → 通过电脑连接”（或点按“重新连接”），再在两分钟内运行命令。"</string>
-    <string name="ui_the_app_changed_during_connection_reopen_8bercue_start_a_new_con" formatted="false">"连接期间应用已变化。请重新打开 8bercue，重新连接后再运行命令。"</string>
+    <string name="ui_open_8bercue_connect_using_computer_or_start_connection_again_th" formatted="false">"请打开“联想eSIM → 通过电脑连接”（或点按“重新连接”），再在两分钟内运行命令。"</string>
+    <string name="ui_the_app_changed_during_connection_reopen_8bercue_start_a_new_con" formatted="false">"连接期间应用已变化。请重新打开 联想eSIM，重新连接后再运行命令。"</string>
     <string name="ui_the_connection_window_changed_use_start_connection_again_then_re" formatted="false">"连接授权已变化。请点按“重新连接”，再运行命令。"</string>
-    <string name="ui_the_app_closed_during_connection_reopen_8bercue_and_start_the_co" formatted="false">"连接期间应用已关闭。请重新打开 8bercue 并重新连接。"</string>
+    <string name="ui_the_app_closed_during_connection_reopen_8bercue_and_start_the_co" formatted="false">"连接期间应用已关闭。请重新打开 联想eSIM 并重新连接。"</string>
     <string name="ui_connection_was_not_confirmed_check_the_app_before_retrying_a_lat" formatted="false">"尚未确认连接。重试前请检查应用，连接仍可能稍后完成。"</string>
-    <string name="ui_the_local_service_could_not_start_keep_8bercue_open_start_a_new" formatted="false">"无法启动本地服务。请保持 8bercue 打开，重新连接后再试。若反复失败，请在“设置 → 兼容性检查”中查看系统限制。"</string>
+    <string name="ui_the_local_service_could_not_start_keep_8bercue_open_start_a_new" formatted="false">"无法启动本地服务。请保持 联想eSIM 打开，重新连接后再试。若反复失败，请在“设置 → 兼容性检查”中查看系统限制。"</string>
     <string name="ui_this_build_needs_android_9_or_later" formatted="false">"此版本需要 Android 9 或更新版本。"</string>
     <string name="ui_this_build_needs_an_arm64_phone_for_card_management" formatted="false">"管理卡片需要 ARM64 手机。"</string>
     <string name="ui_invalid_sm_dp_address" formatted="false">"SM-DP+ 地址无效"</string>
@@ -386,7 +386,7 @@
     <string name="language_system">"跟随系统"</string>
     <string name="language_english">"English"</string>
     <string name="language_chinese">"简体中文"</string>
-      <string name="language_help">"仅更改 8bercue 的显示语言，不更改卡片或手机系统语言。"</string>
+      <string name="language_help">"仅更改 联想eSIM 的显示语言，不更改卡片或手机系统语言。"</string>
     <string name="connection_countdown">"等待运行命令 · 剩余 %1$s"</string>
     <string name="profile_accessibility">"%1$s，%2$s。查看配置详情"</string>
     <string name="profile_switch_replaces">"开启后，此卡将停用“%1$s”。"</string>
@@ -406,7 +406,7 @@
     <string name="connection_telephony_notice">"正在使用实验性系统策略兼容方案，其他 ROM 可能会阻止此通道。"</string>
     <string name="connection_hidl_notice">"卡片读取已核验，但尚未实现 HIDL 管理写入。"</string>
     <string name="connection_verified_notice">"卡片读取已核验，任何更改仍须由你明确确认。"</string>
-    <string name="adb_clipboard_label">"8bercue ADB 连接"</string>
+    <string name="adb_clipboard_label">"联想eSIM ADB 连接"</string>
     <string name="recovery_access_paused">卡片访问已暂停</string>
     <string name="recovery_observed_unknown">已恢复只读访问。上次%1$s的结果仍未确认，所有更改继续暂停，未重试任何操作。</string>
     <string name="recovery_reconnect_for_read">"暂时无法读取卡片。请在“连接与权限”中重新连接后刷新。"</string>
@@ -422,7 +422,7 @@
     <string name="ui_feedback_10">崩溃报告已关闭</string>
     <string name="ui_feedback_11">请在 GlitchTip 项目中确认是否收到。</string>
     <string name="ui_feedback_12">可选崩溃报告</string>
-    <string name="ui_feedback_13">开启后，8bercue 仅向 GlitchTip 发送错误类型和应用代码位置，不会上传原始异常消息、日志、eUICC 详情或个人标识符。接收服务可能处理您的连接 IP 地址。此设置默认关闭。</string>
+    <string name="ui_feedback_13">开启后，联想eSIM 仅向 GlitchTip 发送错误类型和应用代码位置，不会上传原始异常消息、日志、eUICC 详情或个人标识符。接收服务可能处理您的连接 IP 地址。此设置默认关闭。</string>
     <string name="ui_feedback_14">取消</string>
     <string name="ui_feedback_15">关闭</string>
     <string name="ui_feedback_16">开启</string>
@@ -454,7 +454,7 @@
     <string name="ui_feedback_42">无法写入所选文档。</string>
 
       <string name="wireless_adb_preview_title">"无线调试 · 服务发现预览"</string>
-    <string name="wireless_adb_preview_help">"Android 11+：开启开发者选项 → 无线调试，然后选择“使用配对码配对设备”。8bercue 将自动发现本机的配对端口与连接端口。本实验版本暂未实现 TLS 配对与登录。"</string>
+    <string name="wireless_adb_preview_help">"Android 11+：开启开发者选项 → 无线调试，然后选择“使用配对码配对设备”。联想eSIM 将自动发现本机的配对端口与连接端口。本实验版本暂未实现 TLS 配对与登录。"</string>
     <string name="wireless_adb_preview_scan">"发现本机调试服务"</string>
     <string name="wireless_adb_preview_searching">"正在发现本机服务…"</string>
     <string name="wireless_adb_preview_pair">"配对端口：%1$d · 已确认为本机"</string>
@@ -463,7 +463,7 @@
     <string name="wireless_adb_preview_error">"无法发现服务，请确认无线调试已开启；未更改任何系统设置。"</string>
     <string name="wireless_adb_preview_settings">"打开开发者选项"</string>
     <string name="wireless_adb_preview_not_auth">"发现端口不代表 ADB 已授权，仍需完成安全配对。"</string>
-    <string name="wireless_adb_live_help">"Android 12+：开启开发者选项 → 无线调试 → 使用配对码配对设备。请保持 Android 配对码窗口打开，并在 8bercue 通知中输入六位代码，无需电脑。"</string>
+    <string name="wireless_adb_live_help">"Android 12+：开启开发者选项 → 无线调试 → 使用配对码配对设备。请保持 Android 配对码窗口打开，并在 联想eSIM 通知中输入六位代码，无需电脑。"</string>
     <string name="wireless_adb_identity_prepare">"准备本机 ADB 配对身份"</string>
     <string name="wireless_adb_identity_ready">"本机 ADB 身份已就绪"</string>
     <string name="wireless_adb_identity_error">"无法创建本机配对身份；未修改任何调试设置。"</string>
@@ -490,7 +490,7 @@
 
     <string name="wireless_adb_attach_pending">"尚未连接管理服务。请在此页面重新发起连接。"</string>
     <string name="wireless_adb_start_unavailable">"无法启动无线 ADB 前台配对服务"</string>
-    <string name="wireless_adb_notifications_required">"请允许 8bercue 发送通知，以便留在系统设置中输入配对码"</string>
+    <string name="wireless_adb_notifications_required">"请允许 联想eSIM 发送通知，以便留在系统设置中输入配对码"</string>
     <string name="wireless_adb_exporter_verify">"验证本机 TLS 1.3 导出器"</string>
     <string name="wireless_adb_exporter_checking">"正在检查本机 TLS 导出器"</string>
     <string name="wireless_adb_exporter_verified">"已验证密钥库 TLS 导出器"</string>
@@ -513,9 +513,9 @@
   <string name="nav_authorize_phone">在本机完成授权</string>
   <string name="nav_connection_ready">连接已就绪。返回 eSIM 列表后，即可选择和管理卡片。</string>
   <string name="nav_view_esims">返回我的 eSIM</string>
-  <string name="nav_pairing_steps">1. 在 Android 设置中打开「无线调试」。\n2. 选择「使用配对码配对设备」。\n3. 保持配对码窗口打开，通过 8bercue 通知输入配对码。</string>
-  <string name="nav_pairing_help">本机设置需要 Android 12 或更高版本，并连接 Wi-Fi。展开 8bercue 通知，点「输入配对码」。配对完成前请保持系统配对码窗口打开。</string>
-  <string name="nav_authorization_scope">授权后，8bercue 可使用高于普通应用的 Android 系统调试权限，连接本机卡片并执行你明确选择的卡片操作。这不会获取 Root 权限。</string>
+  <string name="nav_pairing_steps">1. 在 Android 设置中打开「无线调试」。\n2. 选择「使用配对码配对设备」。\n3. 保持配对码窗口打开，通过 联想eSIM 通知输入配对码。</string>
+  <string name="nav_pairing_help">本机设置需要 Android 12 或更高版本，并连接 Wi-Fi。展开 联想eSIM 通知，点「输入配对码」。配对完成前请保持系统配对码窗口打开。</string>
+  <string name="nav_authorization_scope">授权后，联想eSIM 可使用高于普通应用的 Android 系统调试权限，连接本机卡片并执行你明确选择的卡片操作。这不会获取 Root 权限。</string>
   <string name="nav_start_setup">开始设置</string>
   <string name="nav_reconnect_help">配对信息会保留。保持 Wi-Fi 与无线调试可用，需要时重新连接即可。</string>
   <string name="nav_computer_required">此版本通过已授权的电脑连接。请使用 USB 连接本机，并按指引运行一条命令。</string>
@@ -552,7 +552,7 @@
   <string name="nav_connection_lost">请重新连接本机。待核验的卡片操作不会被重复执行。</string>
   <string name="nav_pairing_code">六位配对码</string>
   <string name="nav_enter_code">输入配对码</string>
-  <string name="nav_pairing_available">8bercue · 输入配对码</string>
+  <string name="nav_pairing_available">联想eSIM · 输入配对码</string>
   <string name="nav_pairing_notification_help">展开本通知，点「输入配对码」。请保持 Android 配对码窗口打开。</string>
   <string name="nav_connection_details">连接详情</string>
   <string name="recovery_view_only_title">仅可查看</string>
@@ -563,13 +563,13 @@
   <string name="recovery_review_unavailable">这条记录目前无法在 App 内核对。请保留应用数据，通过「帮助与反馈」联系支持。</string>
     <string name="sim_card_label">"SIM 卡 %1$s"</string>
   <string name="nav_choose_connection">选择连接方式</string>
-  <string name="nav_connection_choice_help">选择如何为本机的 8bercue 授权。各方式提供相同的卡片管理权限。</string>
+  <string name="nav_connection_choice_help">选择如何为本机的 联想eSIM 授权。各方式提供相同的卡片管理权限。</string>
   <string name="nav_computer_connection">通过电脑 · USB ADB</string>
   <string name="nav_computer_connection_summary">用 USB 连接本机，在可信任的电脑上运行一条命令。</string>
   <string name="nav_wireless_connection">在本机 · 无线 ADB</string>
   <string name="nav_wireless_connection_summary">通过 Wi-Fi 与 Android 无线调试配对，无需电脑。</string>
   <string name="nav_shizuku_connection">Shizuku</string>
-  <string name="nav_shizuku_connection_summary">使用本机已运行的 Shizuku 服务，按提示允许 8bercue。</string>
+  <string name="nav_shizuku_connection_summary">使用本机已运行的 Shizuku 服务，按提示允许 联想eSIM。</string>
   <string name="nav_shizuku_permission_denied">未获得 Shizuku 授权。可重新选择连接方式再试。</string>
   <string name="nav_shizuku_unavailable">未能通过 Shizuku 完成连接。请保持其 ADB 权限服务运行，或选择其他连接方式。</string>
   <string name="nav_shizuku_connecting">正在通过 Shizuku 连接</string>
