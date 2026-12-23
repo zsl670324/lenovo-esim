@@ -168,7 +168,7 @@
     <string name="ui_connect_with_adb" formatted="false">"Connect with ADB."</string>
     <string name="ui_one_command_no_extra_script_shizuku_or_root" formatted="false">"One command. No extra script, Shizuku or root."</string>
     <string name="ui_1_connect_this_phone" formatted="false">"1. Connect this phone"</string>
-    <string name="ui_enable_usb_debugging_and_authorize_your_trusted_computer_keep_8b" formatted="false">"Enable USB debugging and authorize your trusted computer. Keep 8bercue open on this page."</string>
+    <string name="ui_enable_usb_debugging_and_authorize_your_trusted_computer_keep_8b" formatted="false">"Enable USB debugging and authorize your trusted computer. Keep 联想eSIM open on this page."</string>
     <string name="ui_2_run_this_on_your_computer" formatted="false">"2. Run this on your computer"</string>
     <string name="ui_copy_adb_command" formatted="false">"Copy ADB command"</string>
     <string name="ui_command_copied" formatted="false">"Command copied"</string>
@@ -176,7 +176,7 @@
     <string name="ui_start_connection_again" formatted="false">"Start connection again"</string>
     <string name="ui_the_command_stays_the_same_after_app_updates_with_several_phones" formatted="false">"The command stays the same after app updates. With several phones attached, replace adb shell with adb -s SERIAL shell for this phone."</string>
     <string name="ui_3_wait_for_connection_confirmation" formatted="false">"3. Wait for connection confirmation"</string>
-    <string name="ui_your_computer_must_say_8bercue_connected_or_already_connected_th" formatted="false">"Your computer must say “8bercue connected” or “already connected”. This page then closes automatically and card access is checked. A running process alone does not confirm a connection."</string>
+    <string name="ui_your_computer_must_say_8bercue_connected_or_already_connected_th" formatted="false">"Your computer must say “联想eSIM connected” or “already connected”. This page then closes automatically and card access is checked. A running process alone does not confirm a connection."</string>
     <string name="ui_no_profiles_are_changed_by_connecting_if_the_timer_expires_tap_s" formatted="false">"No profiles are changed by connecting. If the timer expires, tap Start connection again and rerun the same command. Reconnect after a reboot, app update or service termination."</string>
     <string name="ui_delete" formatted="false">"Delete"</string>
     <string name="ui_connect_your_card_to_review_and_install_you_can_enter_or_scan_yo" formatted="false">"Connect your card to review and install. You can enter or scan your code first."</string>
@@ -344,12 +344,12 @@
     <string name="ui_notification_status_is_unavailable_contact_the_operator_if_servi" formatted="false">"Notification status is unavailable. Contact the operator if service is not ready; do not reinstall."</string>
     <string name="ui_notification_delivery_is_not_confirmed_do_not_reinstall_to_retry" formatted="false">"Notification delivery is not confirmed. Do not reinstall to retry it."</string>
     <string name="ui_computer_detected_starting_the_local_service" formatted="false">"Computer detected. Starting the local service…"</string>
-    <string name="ui_open_8bercue_connect_using_computer_or_start_connection_again_th" formatted="false">"Open 8bercue → Connect using computer (or Start connection again), then run the command within two minutes."</string>
-    <string name="ui_the_app_changed_during_connection_reopen_8bercue_start_a_new_con" formatted="false">"The app changed during connection. Reopen 8bercue, start a new connection window and run the command again."</string>
+    <string name="ui_open_8bercue_connect_using_computer_or_start_connection_again_th" formatted="false">"Open 联想eSIM → Connect using computer (or Start connection again), then run the command within two minutes."</string>
+    <string name="ui_the_app_changed_during_connection_reopen_8bercue_start_a_new_con" formatted="false">"The app changed during connection. Reopen 联想eSIM, start a new connection window and run the command again."</string>
     <string name="ui_the_connection_window_changed_use_start_connection_again_then_re" formatted="false">"The connection window changed. Use Start connection again, then rerun the command."</string>
-    <string name="ui_the_app_closed_during_connection_reopen_8bercue_and_start_the_co" formatted="false">"The app closed during connection. Reopen 8bercue and start the connection again."</string>
+    <string name="ui_the_app_closed_during_connection_reopen_8bercue_and_start_the_co" formatted="false">"The app closed during connection. Reopen 联想eSIM and start the connection again."</string>
     <string name="ui_connection_was_not_confirmed_check_the_app_before_retrying_a_lat" formatted="false">"Connection was not confirmed. Check the app before retrying; a late connection may still appear."</string>
-    <string name="ui_the_local_service_could_not_start_keep_8bercue_open_start_a_new" formatted="false">"The local service could not start. Keep 8bercue open, start a new connection window and retry. If it repeats, check system restrictions in Settings → Compatibility check."</string>
+    <string name="ui_the_local_service_could_not_start_keep_8bercue_open_start_a_new" formatted="false">"The local service could not start. Keep 联想eSIM open, start a new connection window and retry. If it repeats, check system restrictions in Settings → Compatibility check."</string>
     <string name="ui_this_build_needs_android_9_or_later" formatted="false">"This build needs Android 9 or later."</string>
     <string name="ui_this_build_needs_an_arm64_phone_for_card_management" formatted="false">"This build needs an ARM64 phone for card management."</string>
     <string name="ui_invalid_sm_dp_address" formatted="false">"Invalid SM-DP+ address"</string>
@@ -386,7 +386,7 @@
     <string name="language_system">"Follow system"</string>
     <string name="language_english">"English"</string>
     <string name="language_chinese">"简体中文"</string>
-      <string name="language_help">"Changes only 8bercue. Card operations and your phone’s system language are unchanged."</string>
+      <string name="language_help">"Changes only 联想eSIM. Card operations and your phone’s system language are unchanged."</string>
     <string name="connection_countdown">"Ready for command · %1$s remaining"</string>
     <string name="profile_accessibility">"%1$s, %2$s. View profile details"</string>
     <string name="profile_switch_replaces">"Turning this on turns off %1$s on this card."</string>
@@ -406,7 +406,7 @@
     <string name="connection_telephony_notice">"Experimental system-policy workaround; another ROM may block it."</string>
     <string name="connection_hidl_notice">"Card reads verified; management writes are not implemented for HIDL."</string>
     <string name="connection_verified_notice">"Card reads verified; changes still require confirmation."</string>
-    <string name="adb_clipboard_label">"8bercue ADB connection"</string>
+    <string name="adb_clipboard_label">"联想eSIM ADB connection"</string>
     <string name="recovery_access_paused">Card access paused</string>
     <string name="recovery_observed_unknown">Read-only access restored. The previous %1$s result is still unknown; all changes remain paused. No operation was retried.</string>
     <string name="recovery_reconnect_for_read">"Card access is temporarily paused. Reconnect in Connection &amp; access, then refresh."</string>
@@ -422,7 +422,7 @@
     <string name="ui_feedback_10">Crash reporting disabled</string>
     <string name="ui_feedback_11">Check the GlitchTip project for receipt.</string>
     <string name="ui_feedback_12">Optional crash reports</string>
-    <string name="ui_feedback_13">If enabled, 8bercue sends only the error class and application code location to GlitchTip. Raw exception messages, logs, eUICC details, and personal identifiers are not uploaded. The receiving service may process your connection IP. This setting is off by default.</string>
+    <string name="ui_feedback_13">If enabled, 联想eSIM sends only the error class and application code location to GlitchTip. Raw exception messages, logs, eUICC details, and personal identifiers are not uploaded. The receiving service may process your connection IP. This setting is off by default.</string>
     <string name="ui_feedback_14">Cancel</string>
     <string name="ui_feedback_15">Turn off</string>
     <string name="ui_feedback_16">Enable</string>
@@ -454,7 +454,7 @@
     <string name="ui_feedback_42">Could not write the selected document.</string>
 
       <string name="wireless_adb_preview_title">"Wireless debugging · discovery preview"</string>
-    <string name="wireless_adb_preview_help">"Android 11+: Enable Developer options → Wireless debugging, then choose Pair device with pairing code. 8bercue discovers this phone&#x27;s pairing and connection ports automatically. Pairing and TLS login are not yet available in this experimental build."</string>
+    <string name="wireless_adb_preview_help">"Android 11+: Enable Developer options → Wireless debugging, then choose Pair device with pairing code. 联想eSIM discovers this phone&#x27;s pairing and connection ports automatically. Pairing and TLS login are not yet available in this experimental build."</string>
     <string name="wireless_adb_preview_scan">"Discover this phone&#x27;s endpoints"</string>
     <string name="wireless_adb_preview_searching">"Searching for the local service…"</string>
     <string name="wireless_adb_preview_pair">"Pairing port: %1$d · detected on this device"</string>
@@ -463,7 +463,7 @@
     <string name="wireless_adb_preview_error">"Discovery unavailable. Check that wireless debugging is enabled; no settings were changed."</string>
     <string name="wireless_adb_preview_settings">"Open Developer options"</string>
     <string name="wireless_adb_preview_not_auth">"Discovery does not authorize ADB; the secure pairing step is still required."</string>
-    <string name="wireless_adb_live_help">"Android 12+: Enable Developer options → Wireless debugging → Pair device with pairing code. Keep the Android pairing screen open and reply with the six-digit code from the 8bercue notification. No computer is required."</string>
+    <string name="wireless_adb_live_help">"Android 12+: Enable Developer options → Wireless debugging → Pair device with pairing code. Keep the Android pairing screen open and reply with the six-digit code from the 联想eSIM notification. No computer is required."</string>
     <string name="wireless_adb_identity_prepare">"Prepare local ADB pairing identity"</string>
     <string name="wireless_adb_identity_ready">"Local ADB identity ready"</string>
     <string name="wireless_adb_identity_error">"Unable to prepare the local pairing identity. No debugging setting was changed."</string>
@@ -489,7 +489,7 @@
 
     <string name="wireless_adb_attach_pending">"Management service is not attached. Retry the connection from this screen."</string>
     <string name="wireless_adb_start_unavailable">"Wireless ADB foreground pairing could not start"</string>
-    <string name="wireless_adb_notifications_required">"Enable notifications for 8bercue to enter the system pairing code without leaving Settings"</string>
+    <string name="wireless_adb_notifications_required">"Enable notifications for 联想eSIM to enter the system pairing code without leaving Settings"</string>
     <string name="wireless_adb_exporter_verify">"Verify local TLS 1.3 exporter"</string>
     <string name="wireless_adb_exporter_checking">"Checking local TLS exporter"</string>
     <string name="wireless_adb_exporter_verified">"Keystore TLS exporter verified"</string>
@@ -512,9 +512,9 @@
   <string name="nav_authorize_phone">Authorize on this phone</string>
   <string name="nav_connection_ready">Your connection is ready. Return to your eSIMs to choose a card or manage it.</string>
   <string name="nav_view_esims">View my eSIMs</string>
-  <string name="nav_pairing_steps">1. Open Wireless debugging in Android Settings.\n2. Choose Pair device with pairing code.\n3. Keep the code window open and enter the code in the 8bercue notification.</string>
-  <string name="nav_pairing_help">Wireless setup requires Android 12 or later and Wi-Fi. Expand the 8bercue notification and choose Enter pairing code. Keep the system pairing window open until pairing finishes.</string>
-  <string name="nav_authorization_scope">Android debugging gives 8bercue more access than an ordinary app. It uses this permission to connect to this phone’s card and perform the card operations you request. This does not grant root.</string>
+  <string name="nav_pairing_steps">1. Open Wireless debugging in Android Settings.\n2. Choose Pair device with pairing code.\n3. Keep the code window open and enter the code in the 联想eSIM notification.</string>
+  <string name="nav_pairing_help">Wireless setup requires Android 12 or later and Wi-Fi. Expand the 联想eSIM notification and choose Enter pairing code. Keep the system pairing window open until pairing finishes.</string>
+  <string name="nav_authorization_scope">Android debugging gives 联想eSIM more access than an ordinary app. It uses this permission to connect to this phone’s card and perform the card operations you request. This does not grant root.</string>
   <string name="nav_start_setup">Start setup</string>
   <string name="nav_reconnect_help">Your pairing is remembered. Keep Wi-Fi and Wireless debugging enabled, then connect again when needed.</string>
   <string name="nav_computer_required">This build connects through an authorized computer. Connect this phone by USB and follow the one-command guide.</string>
@@ -551,7 +551,7 @@
   <string name="nav_connection_lost">Reconnect to this phone. Pending card operations will not be repeated.</string>
   <string name="nav_pairing_code">Six-digit pairing code</string>
   <string name="nav_enter_code">Enter pairing code</string>
-  <string name="nav_pairing_available">8bercue · Enter pairing code</string>
+  <string name="nav_pairing_available">联想eSIM · Enter pairing code</string>
   <string name="nav_pairing_notification_help">Expand this notification and choose Enter pairing code. Keep the Android pairing window open.</string>
   <string name="nav_connection_details">Connection details</string>
   <string name="recovery_view_only_title">View only</string>
@@ -562,13 +562,13 @@
   <string name="recovery_review_unavailable">This record cannot currently be reviewed in the app. Keep app data and use Help and feedback for support.</string>
     <string name="sim_card_label">"SIM %1$s"</string>
   <string name="nav_choose_connection">Choose a connection method</string>
-  <string name="nav_connection_choice_help">Choose how to authorize 8bercue on this phone. Each method provides the same card management access.</string>
+  <string name="nav_connection_choice_help">Choose how to authorize 联想eSIM on this phone. Each method provides the same card management access.</string>
   <string name="nav_computer_connection">Computer · USB ADB</string>
   <string name="nav_computer_connection_summary">Connect this phone by USB and run one command on a trusted computer.</string>
   <string name="nav_wireless_connection">This phone · Wireless ADB</string>
   <string name="nav_wireless_connection_summary">Pair with Android Wireless debugging over Wi-Fi. No computer is needed.</string>
   <string name="nav_shizuku_connection">Shizuku</string>
-  <string name="nav_shizuku_connection_summary">Use the Shizuku service already running on this phone. Allow 8bercue when asked.</string>
+  <string name="nav_shizuku_connection_summary">Use the Shizuku service already running on this phone. Allow 联想eSIM when asked.</string>
   <string name="nav_shizuku_permission_denied">Shizuku authorization was not granted. Choose a connection method to try again.</string>
   <string name="nav_shizuku_unavailable">Shizuku could not complete the connection. Keep its service running with ADB permissions, or choose another connection method.</string>
   <string name="nav_shizuku_connecting">Connecting through Shizuku</string>
