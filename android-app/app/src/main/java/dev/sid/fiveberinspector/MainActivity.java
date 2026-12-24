@@ -821,7 +821,8 @@ public final class MainActivity extends Activity {
     else if(screen==SettingsNavigation.CONNECTION)navigate(connectionReturnScreen);
     else if(screen==6)navigate(computerReturnScreen);
     else if (screen != 0) navigate(SettingsNavigation.parent(screen));
-    else finish();
+    // Home screen: consume the edge/back gesture without exiting.
+    // Leaving to the launcher is left to the system swipe-up Home gesture.
   }
   private void render() {
     if (destroyed) return;
