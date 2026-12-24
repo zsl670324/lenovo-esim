@@ -47,6 +47,8 @@ public final class MainActivity extends Activity {
   private final ProfileDetailSession detailSelection = new ProfileDetailSession();
   private final java.util.IdentityHashMap<View,Boolean> controlAvailability = new java.util.IdentityHashMap<>();
   private Dialog installResultDialog;
+  private Dialog compatNoticeDialog;
+  private boolean compatNoticeShown;
   private Dialog activeSheet;
   private Dialog bootstrapSheet;
   private boolean showConfirmation;
@@ -813,6 +815,7 @@ public final class MainActivity extends Activity {
     if (now - lastBackAt < 400) return;
     lastBackAt = now;
     if (installResultDialog != null && installResultDialog.isShowing()) return;
+    if (compatNoticeDialog != null && compatNoticeDialog.isShowing()) { compatNoticeDialog.dismiss(); return; }
     if (activeSheet != null && activeSheet.isShowing()) { activeSheet.dismiss(); return; }
     if (bootstrapSheet != null && bootstrapSheet.isShowing()) { bootstrapSheet.dismiss(); return; }
     if(OPERATIONS.running())return;
@@ -952,11 +955,54 @@ public final class MainActivity extends Activity {
     });
   }
 
+  private void showCompatNotice() {
+    if (destroyed) return;
+    if (screen != 0) { compatNoticeShown = false; return; }
+    if (!resumed) { handler.postDelayed(this::showCompatNotice, 500); return; }
+    if (compatNoticeDialog != null && compatNoticeDialog.isShowing()) return;
+    Dialog dialog = new Dialog(this);
+    compatNoticeDialog = dialog;
+    dialog.requestWindowFeature(Window.FEATURE_NO_TITLE);
+    LinearLayout body = new LinearLayout(this);
+    body.setOrientation(LinearLayout.VERTICAL);
+    body.setPadding(dp(24), dp(22), dp(24), dp(22));
+    GradientDrawable bg = glass(28);
+    bg.setStroke(dp(1), darkTheme ? 0x99fbbf24 : 0x99d97706);
+    body.setBackground(bg);
+    body.setElevation(dp(6));
+    TextView copy = text("\u26a0 " + s(R.string.ui_android17_only_warning), 15,
+        darkTheme ? 0xffffd28a : 0xff92400e, true);
+    copy.setGravity(Gravity.CENTER);
+    body.addView(copy);
+    dialog.setContentView(body);
+    dialog.setCancelable(true);
+    dialog.setCanceledOnTouchOutside(true);
+    body.setOnClickListener(v -> dialog.dismiss());
+    Runnable autoDismiss = () -> { if (dialog.isShowing()) dialog.dismiss(); };
+    dialog.setOnDismissListener(d -> {
+      handler.removeCallbacks(autoDismiss);
+      if (compatNoticeDialog == dialog) compatNoticeDialog = null;
+    });
+    dialog.show();
+    Window w = dialog.getWindow();
+    if (w != null) {
+      w.setBackgroundDrawableResource(android.R.color.transparent);
+      w.setGravity(Gravity.CENTER);
+      int width = Math.min((int) (getResources().getDisplayMetrics().widthPixels * .86f), dp(360));
+      w.setLayout(width, WindowManager.LayoutParams.WRAP_CONTENT);
+    }
+    handler.postDelayed(autoDismiss, 3000);
+  }
   private void home() {
     LinearLayout warning=box();warning.setPadding(dp(16),dp(12),dp(16),dp(12));
     GradientDrawable warnBg=new GradientDrawable();warnBg.setColor(0x33f59e0b);warnBg.setCornerRadius(dp(20));warnBg.setStroke(dp(1),darkTheme?0x99fbbf24:0x99d97706);warning.setBackground(warnBg);
     warning.addView(text("\u26a0 "+s(R.string.ui_android17_only_warning),14,darkTheme?0xffffd28a:0xff92400e,true));
+    warning.setVisibility(View.GONE);
     add(warning,18);
+    if (!compatNoticeShown) {
+      compatNoticeShown = true;
+      handler.postDelayed(this::showCompatNotice, 350);
+    }
     if (!managementUnavailable().isEmpty()) {
       add(text(s(R.string.ui_installation_supported_management_unavailable),20,TEXT,true),24);
       add(text(managementUnavailable()),12);return;
@@ -1675,7 +1721,7 @@ public final class MainActivity extends Activity {
     navigationItem(group,s(R.string.ui_check_update),s(R.string.ui_current_version)+BuildConfig.VERSION_NAME,"records",this::showUpdateCheck);
     navigationItem(group,s(R.string.ui_privacy_information),"","privacy",()->showBundledText(s(R.string.ui_privacy_information),"legal/privacy.txt"));
     navigationItem(group,s(R.string.ui_third_party_notices),"","records",()->showBundledText(s(R.string.ui_third_party_notices),"legal/third-party-notices.txt"));
-    add(text("联想eSIM 1.0",14,MUTED,false),28);
+    add(text("联想eSIM "+BuildConfig.VERSION_NAME,14,MUTED,false),28);
     add(text(s(R.string.ui_modified_build_notice),12,MUTED,false),10);
   }
 
@@ -2243,6 +2289,7 @@ public final class MainActivity extends Activity {
     clearCredentials();
     clearDetailSelection();
     if (installResultDialog != null) installResultDialog.dismiss();
+    if (compatNoticeDialog != null) compatNoticeDialog.dismiss();
     if (activeSheet != null) activeSheet.dismiss();
     destroyed = true;
     shizukuPermissionPending=false;
