@@ -246,7 +246,7 @@
     <string name="ui_theme_system" formatted="false">"Theme: System"</string>
     <string name="ui_theme_light_option" formatted="false">"Light"</string>
     <string name="ui_theme_dark_option" formatted="false">"Dark"</string>
-    <string name="ui_android17_only_warning" formatted="false">"This app only supports the latest Android 17."</string>
+    <string name="ui_android17_only_warning" formatted="false">"Tested compatible with Android 17. Other versions may not work properly."</string>
       <string name="ui_eid_269" formatted="false">"EID  "</string>
     <string name="ui_profiles" formatted="false">"Profiles  "</string>
     <string name="ui_storage" formatted="false">"Storage  "</string>
