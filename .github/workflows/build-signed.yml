@@ -14,6 +14,9 @@ jobs:
         run: |
           yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses > /dev/null || true
           $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager "platforms;android-36" "build-tools;36.0.0"
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.13'
       - name: Decode keystore from secrets
         env:
           KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
@@ -29,7 +32,7 @@ jobs:
           FIVEBER_RELEASE_STORE_PASSWORD: ${{ secrets.KEYSTORE_STOREPASSWORD }}
           FIVEBER_RELEASE_KEY_ALIAS: ${{ secrets.KEYSTORE_KEYALIAS }}
           FIVEBER_RELEASE_KEY_PASSWORD: ${{ secrets.KEYSTORE_KEYPASSWORD }}
-        run: bash android-app/gradlew -p android-app :app:assembleRelease --console=plain --no-daemon
+        run: gradle -p android-app :app:assembleRelease --console=plain --no-daemon
       - name: Verify signature
         run: |
           set -euo pipefail
